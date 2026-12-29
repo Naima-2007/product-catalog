@@ -1,4 +1,3 @@
-
 function ProductCard({ product }) {
   return (
     <div className="card">
